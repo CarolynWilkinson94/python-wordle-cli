@@ -1,0 +1,5 @@
+ia, 6, False, birth
+ia, 1, True, stein
+ia, 6, True, baler
+Caz, 1, True, yearn
+caz, 4, True, spawn
